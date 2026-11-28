@@ -85,7 +85,7 @@ public class FakeMoneyClient implements ClientModInitializer {
         public void render(DrawContext context, int mouseX, int mouseY, float delta) {
             super.render(context, mouseX, mouseY, delta);
             context.drawCenteredTextWithShadow(this.textRenderer,
-                    Text.literal("Balance: $" + fmt(balance)), this.width / 2, this.height / 2, 0xFFFFFF);
+                    Text.literal("Balance: $" + fmt(balance)), this.width / 2, this.height / 2, 0xFFFFFFFF);
         }
     }
 }
